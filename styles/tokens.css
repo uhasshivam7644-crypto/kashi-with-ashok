@@ -1,0 +1,136 @@
+/* ==========================================================================
+   Kashi Yatra — Golden Hour on the Ganga Design Tokens
+   Calm, devotional, warm sandstone & brass palette, mobile-first typography
+   ========================================================================== */
+
+:root {
+  /* Core Palette — Golden Hour Sandstone & Sacred Ganga */
+  --bg-ivory: #fbf7ef;
+  --bg-cream: #f6efe2;
+  --bg-sand: #eee1cb;
+  --bg-sand-deep: #e3ceb0;
+  --surface-card: #fffdf8;
+  --surface-glass: rgba(251, 247, 239, 0.88);
+
+  /* Ink & Neutrals */
+  --ink-deep: #1e1610;
+  --ink-body: #3e3126;
+  --ink-muted: #6c5b4d;
+  --ink-subtle: #8f7e6f;
+
+  /* Ganga Dusk & Temple Brass */
+  --ganga-abyss: #0f1e28;
+  --ganga-dusk: #152936;
+  --ganga-teal: #1e3b4d;
+  --ganga-mist: #2d5166;
+
+  /* Saffron, Marigold & Gold */
+  --saffron: #bd4e14;
+  --saffron-hover: #9f3e0c;
+  --marigold: #df8d22;
+  --gold: #b47d24;
+  --gold-bright: #e0ad4e;
+  --gold-tint: rgba(180, 125, 36, 0.14);
+
+  /* Semantic Status */
+  --ok-bg: #e8f3ea;
+  --ok-ink: #1e6234;
+  --warn-bg: #fdf0dd;
+  --warn-ink: #974f08;
+
+  /* Borders & Elevations */
+  --border-light: rgba(108, 91, 77, 0.16);
+  --border-gold: rgba(180, 125, 36, 0.34);
+  --shadow-soft: 0 8px 26px rgba(30, 22, 16, 0.07);
+  --shadow-card: 0 14px 36px rgba(30, 22, 16, 0.11);
+  --shadow-glow: 0 16px 46px rgba(189, 78, 20, 0.18);
+
+  /* Typography */
+  --font-display: "Cormorant Garamond", "Palatino Linotype", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-devanagari: "Noto Sans Devanagari", "Kohinoor Devanagari", sans-serif;
+
+  /* Radii & Spacing */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-pill: 999px;
+
+  --container-max: 1240px;
+  --nav-height: 68px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  color: var(--ink-body);
+  background-color: var(--bg-ivory);
+  background-image:
+    radial-gradient(circle at 12% 0%, rgba(224, 173, 78, 0.12), transparent 42%),
+    radial-gradient(circle at 88% 14%, rgba(189, 78, 20, 0.07), transparent 36%);
+  line-height: 1.62;
+  overflow-x: hidden;
+  overflow-x: clip;
+  padding-bottom: 76px;
+}
+
+@media (min-width: 900px) {
+  body {
+    padding-bottom: 0;
+  }
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  color: var(--ink-deep);
+  line-height: 1.15;
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+
+.devanagari {
+  font-family: var(--font-devanagari);
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

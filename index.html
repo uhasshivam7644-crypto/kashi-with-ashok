@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%232e231c'/%3E%3Ccircle cx='16' cy='16' r='6' fill='none' stroke='%23e0ad4e' stroke-width='2'/%3E%3C/svg%3E" />
+    <title>Kashi with Ashok • Licensed Varanasi (Kashi) Tour Guide, Hotels & Trip Planner</title>
+    <meta
+      name="description"
+      content="Golden-hour guided journeys across Varanasi's 84 ghats, Kashi Vishwanath, Sarnath, Ayodhya, Prayagraj & Gaya with Ministry of Tourism licensed guide Ashok Kumar Sahu."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Noto+Sans+Devanagari:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/tokens.css?v=8" />
+    <link rel="stylesheet" href="styles/layout.css?v=8" />
+    <link rel="stylesheet" href="styles/components.css?v=8" />
+  </head>
+  <body>
+    <!-- Minimalist Top Navbar matching Screenshot 1 -->
+    <header class="navbar">
+      <div class="container navbar__inner">
+        <a href="#top" class="brand">
+          <div class="brand__crest" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <circle cx="12" cy="12" r="4.5" />
+              <path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1" />
+            </svg>
+          </div>
+          <div class="brand__text">
+            <span class="brand__name">Kashi with Ashok</span>
+            <span class="brand__sub" data-i18n="brandSub">VARANASI · INDIA</span>
+          </div>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary sections">
+          <a href="#places" data-i18n="navPlaces">Places</a>
+          <a href="#hotels" data-i18n="navHotels">Hotels</a>
+          <a href="#fleet-guide" data-i18n="navTravel">Travel</a>
+          <a href="packages.html?v=8" data-i18n="navPackages">Packages</a>
+          <a href="#trip-budget" data-i18n="navBudget">Trip planner</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button
+            type="button"
+            class="locale-trigger"
+            id="locale-trigger-btn"
+            aria-haspopup="true"
+            title="Select Language and Currency"
+          >
+            🌐 <span id="locale-trigger-label">EN · ₹</span> ▾
+          </button>
+          <a
+            href="https://wa.me/919935288171?text=Namaste%20Ashok%20Ji!%20I%20would%20like%20to%20book%20a%20Varanasi%20trip."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn--espresso btn--nav"
+            data-i18n="navWhatsapp"
+          >
+            💬 Book on WhatsApp
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Language & Multi-Currency Popover -->
+    <div id="locale-popover" class="locale-popover" role="dialog" aria-label="Language and currency selector"></div>
+
+    <main id="top">
+      <!-- Screenshot 1: Full-Bleed Clean Minimalist Hero Banner -->
+      <section class="hero-minimal">
+        <img
+          id="hero-slide-img"
+          src="assets/images/hero-ghats.jpg"
+          alt="Varanasi Ghats along the Ganga at golden hour"
+          class="hero-minimal__img"
+        />
+        <div class="hero-minimal__scrim"></div>
+
+        <div class="container hero-minimal__inner">
+          <div class="hero-minimal__eyebrow" data-i18n="heroEyebrow">PRIVATE TOURS OF KASHI</div>
+          <h1 class="hero-minimal__title" id="hero-slide-title">
+            Discover the soul of <em>Varanasi.</em>
+          </h1>
+          <p class="hero-minimal__lead" data-i18n="heroLead">
+            From sunrise on the Ganga to the sacred lanes of Kashi, explore with your local guide, Ashok Kumar Sahu.
+          </p>
+
+          <div class="hero-minimal__ctas">
+            <a href="#trip-budget" class="btn btn--gold" data-i18n="heroPlanCta">📅 Plan your trip →</a>
+            <a href="#places" class="btn btn--hero-glass" data-i18n="heroExploreCta">Explore places ⌄</a>
+          </div>
+
+          <div class="hero-minimal__footer">
+            <span id="hero-slide-loc">📍 Ganga Ghats, Varanasi</span>
+            <div class="hero-slide-controls">
+              <span id="hero-slide-count" class="tabular">01 / 03</span>
+              <button type="button" class="hero-circle-btn" id="hero-prev-btn" aria-label="Previous hero slide">←</button>
+              <button type="button" class="hero-circle-btn" id="hero-next-btn" aria-label="Next hero slide">→</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Screenshot 1: Minimalist Guide & Guest Experience Two-Column Strip -->
+      <section class="guide-strip">
+        <div class="container">
+          <div class="guide-strip__grid">
+            <div class="guide-strip__left">
+              <img src="assets/images/ashok-avatar.jpg" alt="Ashok Kumar Sahu — Varanasi Tour Guide" class="guide-portrait" />
+              <div>
+                <div class="guide-strip__kicker" data-i18n="guideEyebrow">YOUR LOCAL GUIDE</div>
+                <h2 style="font-size:1.75rem; margin-bottom:4px;">Ashok Kumar Sahu</h2>
+                <p style="font-size:0.9rem; color:var(--ink-muted); margin:0 0 10px; max-width:48ch;" data-i18n="guideBio">
+                  A Varanasi guide for private walks, temple visits and thoughtfully planned journeys. Ashok helps with stays, cars and the little details of your trip.
+                </p>
+                <div style="display:flex; flex-wrap:wrap; align-items:center; gap:14px; font-size:0.84rem; font-weight:700;">
+                  <a href="tel:+919935288171" style="text-decoration:none; color:var(--ink-deep);" data-i18n="guideCallCta">📞 Call Ashok →</a>
+                  <button
+                    type="button"
+                    id="toggle-guide-cred"
+                    style="background:none; border:0; padding:0; font-weight:600; color:#9e6b21; cursor:pointer; font-size:0.82rem;"
+                  >
+                    Credentials & Languages ▾
+                  </button>
+                </div>
+
+                <div id="guide-cred-drawer" class="guide-details-drawer">
+                  <div class="credential-pills" style="margin:0 0 8px;">
+                    <span class="tag tag--gold">Ministry of Tourism Licensed</span>
+                    <span class="tag">15+ Yrs Guiding • Ex-Taj & Radisson</span>
+                    <span class="tag">EN · HI · FR · ES (DE/JP Network)</span>
+                  </div>
+                  <div>
+                    <strong>Office:</strong> S 27/56 C2, Girdhar Nagar, Nawalpur Basahi, Varanasi •
+                    <strong>Email:</strong> <a href="mailto:ashoksahu_06@yahoo.com" style="color:var(--saffron);">ashoksahu_06@yahoo.com</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="guide-strip__right">
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+                <span style="font-size:0.7rem; font-weight:700; letter-spacing:0.12em; color:#9e6b21;">❝ GUEST EXPERIENCE</span>
+                <button
+                  type="button"
+                  id="review-next-btn"
+                  style="background:none; border:1px solid rgba(46,35,28,0.16); border-radius:999px; padding:3px 10px; font-size:0.74rem; cursor:pointer; color:var(--ink-muted);"
+                >
+                  Next Review →
+                </button>
+              </div>
+              <blockquote class="guide-strip__quote" id="guide-review-quote">
+                His prompt, professional, courteous, and informative service was exceptional.
+              </blockquote>
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; font-size:0.78rem; color:var(--ink-muted);">
+                <span id="guide-review-author">Bob Zandieh · USA</span>
+                <a
+                  href="https://www.google.com/search?q=guidevaranasi.com+Ashok+Kumar+Sahu+Varanasi+reviews"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style="color:var(--ink-deep); text-decoration:underline;"
+                >
+                  Find Google reviews ↗
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Above-the-Fold Multi-City Travel Packages Banner (Extend Varanasi Alongside) -->
+      <section class="top-packages-band" id="extra-packages" aria-label="Multi-city travel packages">
+        <div class="container" id="top-packages-banner-root"></div>
+      </section>
+
+      <!-- Places to Visit in Varanasi: Clubbed Ghats (Dropdown + Seasonal Timings) + Clean Temples Grid -->
+      <section class="section" id="places">
+        <div class="container">
+          <div class="section-header">
+            <div class="eyebrow" data-i18n="placesEyebrow">Sacred Landmarks of Kashi</div>
+            <h2 class="section-title" data-i18n="placesTitle">Places to Visit in Varanasi</h2>
+            <p class="section-subtitle" data-i18n="placesSub">
+              Explore our unified Ghats Guide (with every ghat dropdown & Summer/Winter ritual shifts) or tap any temple & heritage card below to view backdrop history, timings, and official direct booking links.
+            </p>
+          </div>
+
+          <!-- Single Clubbed Ghats Section with Ghat Dropdown + Screenshot 2 Seasonal Timings -->
+          <div id="unified-ghats-root"></div>
+
+          <!-- Non-Ghat Varanasi Temples & Monuments -->
+          <div id="places-grid-root" class="places-grid"></div>
+        </div>
+      </section>
+
+      <!-- 3D Sliding Window to ALL 84 Ghats (Warm Terracotta & Sandalwood Theme + Ghat Photos) -->
+      <section class="section section--terracotta-dawn" id="ghats-84">
+        <div class="container">
+          <div class="section-header section-header--center">
+            <div class="eyebrow" data-i18n="ghatsEyebrow">Interactive 3D Riverfront Window</div>
+            <h2 class="section-title" data-i18n="ghatsTitle">All 84 Ghats: South (Assi) to North (Namo & Adi Keshav)</h2>
+            <p class="section-subtitle" data-i18n="ghatsSub">
+              Browse all 84 traditional ghats and Namo Ghat in exact South-to-North geographical order with live riverfront photography.
+            </p>
+          </div>
+          <div id="ghats-3d-root"></div>
+        </div>
+      </section>
+
+      <!-- Hotels + Room Tiers + Amenities + Parking + Google Maps Distance Sidebar -->
+      <section class="section section--sand" id="hotels">
+        <div class="container">
+          <div class="section-header">
+            <div class="eyebrow" data-i18n="hotelsEyebrow">Curated Stays + Live Google Map Distances</div>
+            <h2 class="section-title" data-i18n="hotelsTitle">Varanasi Hotels, Rooms &amp; Parking Guide</h2>
+            <p class="section-subtitle" data-i18n="hotelsSub">
+              Compare every room category, check on-site vs nearest municipal parking fees, and inspect live Google Maps distances in the sidebar.
+            </p>
+          </div>
+          <div id="hotels-workspace-root"></div>
+        </div>
+      </section>
+
+      <!-- Tour & Travels Fleet + Guide Pricing -->
+      <section class="section" id="fleet-guide">
+        <div class="container">
+          <div class="section-header">
+            <div class="eyebrow" data-i18n="fleetEyebrow">Private Cars, Coaches, Boats & Guide Fees</div>
+            <h2 class="section-title" data-i18n="fleetTitle">Tour & Travels Fleet + Licensed Guide Tariffs</h2>
+            <p class="section-subtitle" data-i18n="fleetSub">
+              Transparent per-day, per-hour, airport transfer, and private boat tariffs aligned with guidevaranasi.com standards.
+            </p>
+          </div>
+          <div id="fleet-guide-root"></div>
+        </div>
+      </section>
+
+      <!-- 2 Separate Columns: (1) Varanasi + Ayodhya + Prayagraj & (2) Varanasi + Ayodhya + Prayagraj + Gaya -->
+      <section class="section section--sand" id="packages">
+        <div class="container">
+          <div class="section-header">
+            <div class="eyebrow" data-i18n="packagesEyebrow">Complete Multi-City Pilgrimage Packages</div>
+            <h2 class="section-title" data-i18n="packagesTitle">Varanasi + Ayodhya + Prayagraj & Gaya Packages</h2>
+            <p class="section-subtitle" data-i18n="packagesSub">
+              Compare our two signature spiritual circuits side by side—each with detailed day-by-day itineraries and deep descriptions of every temple, sangam, stupa, and ritual site.
+            </p>
+          </div>
+          <div id="packages-root"></div>
+        </div>
+      </section>
+
+      <!-- All-in-One Trip Budget Summary -->
+      <section class="section" id="trip-budget">
+        <div class="container">
+          <div class="section-header">
+            <div class="eyebrow" data-i18n="budgetEyebrow">All-in-One Transparent Estimator</div>
+            <h2 class="section-title" data-i18n="budgetTitle">Your Complete Trip Budget Summary</h2>
+            <p class="section-subtitle" data-i18n="budgetSub">
+              Combine your hotel, dining, vehicle, boat, guide language, and optional Ayodhya / Prayagraj / Gaya circuits — then send the itemized itinerary straight to Ashok on WhatsApp.
+            </p>
+          </div>
+          <div id="budget-summary-root"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Full-Bleed Backdrop Place Modal -->
+    <div id="place-backdrop-modal" class="backdrop-modal" aria-live="polite"></div>
+
+    <!-- Mobile Sticky Quick-Book & Live Budget Bar -->
+    <div class="mobile-bar">
+      <a href="#trip-budget" class="mobile-bar__budget">
+        <span class="mobile-bar__label">Estimated Trip Budget</span>
+        <span class="mobile-bar__amount tabular" id="mobile-budget-amount">₹44,200</span>
+      </a>
+      <a href="tel:+919935288171" class="btn btn--gold btn--sm">Call</a>
+      <a
+        id="mobile-wa-btn"
+        href="https://wa.me/919935288171?text=Namaste%20Ashok%20Ji!%20Please%20share%20my%20custom%20Varanasi%20quote."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn--whatsapp btn--sm"
+      >
+        WhatsApp
+      </a>
+    </div>
+
+    <footer class="footer">
+      <div class="container">
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:20px;">
+          <div>
+            <h3 style="color:#f6d58f; font-size:1.55rem; margin-bottom:6px;">Kashi with Ashok • Ashok Kumar Sahu</h3>
+            <p style="font-size:0.86rem; max-width:52ch; margin:0;">
+              Ministry of Tourism Govt. of India Licensed Tour Guide • S 27/56 C2, Girdhar Nagar, Nawalpur Basahi, Varanasi - 221003, Uttar Pradesh, India.
+            </p>
+          </div>
+          <div style="font-size:0.88rem;">
+            <div><strong>WhatsApp / Phone:</strong> <a href="tel:+919935288171">+91 99352 88171</a></div>
+            <div><strong>Email:</strong> <a href="mailto:ashoksahu_06@yahoo.com">ashoksahu_06@yahoo.com</a></div>
+            <div><strong>Reference Portal:</strong> <a href="https://guidevaranasi.com" target="_blank" rel="noopener noreferrer">guidevaranasi.com</a></div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="src/app.js?v=8"></script>
+  </body>
+</html>
